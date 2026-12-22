@@ -85,10 +85,13 @@ This project was completed as part of my Machine Learning and AI learning experi
 
 The certificate documents are available in this repository:
 
-- `Ardent_Industrial_internship_certificate.pdf`
-- `Ardent_Industrial_Training_certificate.pdf`
-- `ARDENT_Internship_Program_certificate.pdf`
-- `Ardent_Project_Letter.pdf`
+[Ardent_Industrial_internship_certificate.pdf](https://github.com/user-attachments/files/16562391/Ardent_Industrial_internship_certificate.pdf)
+
+[Ardent_Industrial_Training_certificate.pdf](https://github.com/user-attachments/files/16562393/Ardent_Industrial_Training_certificate.pdf)
+
+[ARDENT_Internship_Program_certificate.pdf](https://github.com/user-attachments/files/16562395/ARDENT_Internship_Program_certificate.pdf)
+
+[Ardent_Project_Letter.pdf](https://github.com/user-attachments/files/16562396/Ardent_Project_Letter.pdf)
 
 ## Learning Outcomes
 
@@ -106,11 +109,3 @@ Through this project, I gained practical experience in:
 **Author:** Subhajit Sarkar
 
 **GitHub Repository:** [Email and SMS Spam Classifier](https://github.com/subhajitsarkar2k/email-sms-spam-classifier)
-
-[Ardent_Industrial_internship_certificate.pdf](https://github.com/user-attachments/files/16562391/Ardent_Industrial_internship_certificate.pdf)
-
-[Ardent_Industrial_Training_certificate.pdf](https://github.com/user-attachments/files/16562393/Ardent_Industrial_Training_certificate.pdf)
-
-[ARDENT_Internship_Program_certificate.pdf](https://github.com/user-attachments/files/16562395/ARDENT_Internship_Program_certificate.pdf)
-
-[Ardent_Project_Letter.pdf](https://github.com/user-attachments/files/16562396/Ardent_Project_Letter.pdf)
